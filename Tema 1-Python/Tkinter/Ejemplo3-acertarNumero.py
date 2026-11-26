@@ -10,7 +10,7 @@ window.geometry('550x300')
 # lblTitle.config(bg="#000",fg="red",cursor="pencil", width=20)
 # lblTitle.grid(column=0, row=0)
 
-imageNormal = PhotoImage(file="Tema 1-Python/Tkinter/imagen/logo.png")
+imageNormal = PhotoImage(file="imagen/logo.png")
 imageSmall = imageNormal.subsample(3, 3)
 lblImagen = Label(window, image = imageSmall)
 lblImagen.grid(column=0,row=0)
