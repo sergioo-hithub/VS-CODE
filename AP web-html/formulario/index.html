@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Sergio Doblas García">
-    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages/index.css">
     <title>Incidencia de clase</title>
 </head>
 <body>
@@ -12,14 +12,19 @@
         <img src="imagenes/IAT-LOGOTIPO.jpg" alt="IAT-LOGOTIPO">
     </header>
     <main>
-        <form action="procesarincidencia.php" method="post" enctype="multipart/form-data">
+        <form action="#" method="post" enctype="multipart/form-data">
             <fieldset>
                 <legend>Nueva Incidencia</legend>
                 <div class="elemento-formulario">
+                    
                     <label for="Profesor">Profesor *:</label>
                     <input type="text" id="Profesor" name="Profesor" placeholder="Escribe tu nombre aquí." required><br>
+                </div>
+                <div class="elemento-formulario">
                     <label for="Correo electrónico">Correo electrónico *:</label>
                     <input type="email" id="Correo electrónico" name="Correo electrónico" placeholder="Escribe tu nombre aquí." required><br>
+                </div>
+                <div class="elemento-formulario">
                     <label for="Departamento">Departamento *:</label>
                     <select id="Departamento" name="Departamento" required>
                     <option value="Elige">Elige la opción que quieras</option>
@@ -30,28 +35,39 @@
                 <div class="elemento-formulario">
                     <label for="Aula">Aula *:</label>
                     <input type="number" id="Aula" name="Aula" placeholder="Indica aquí el aula de la Incidencia. " required><br>
+                </div>
                     <label for="Dia de la incidencia">Dia de la incidencia *:</label>
                     <input type="date" id="fecha" name="fecha" required><br>
+                <div class="elemento-formulario">
                     <label for="Hora">Hora de la incidencia *:</label>
                     <input type="time" id="hora" name="hora" required>
                 </div>
                 <div class="elemento-formulario">
                     <label for="descripción">Descripción de la incidencia *:</label>
                     <textarea name="descripción" rows="2" cols="27"></textarea>
-                    <label for="Imagen">Imagen de la incidencia (opcional):</label>
-                    <button type="button" onclick=""></button>
+                </div>
+                <div class="imagen-submit">
+                    <label for="imagen">Imagen de la incidencia (opcional):</label>
+                    <input type="file" id="imagen" name="imagen" accept="image/*">
+                </div>
+                <div class="submit-reset">
+                    <input type="submit" value="Enviar incidencia">
+                    <input type="reset" value="Borrar formulario"> 
                 </div>
             </fieldset>
         </form>
     </main>
     <footer>
-        <div class="Siguenos"></div>
+        <div class="siguenos">
         <h3>Siguenos</h3>
-        <a href="https://www.facebook.com/cpifpalanturing/?locale=es_ES"><img src="imagenes/facebook.png" alt="facebook"></a>
-        <a href="https://x.com/cpifpalanturing?lang=es"><img src="imagenes/twitter.png" alt="twitter"></a>
-        <a href="https://www.instagram.com/cpifpalanturing/?hl=es"><img src="imagenes/instagram.png" alt="instagram"></a>
-        <a href="https://www.youtube.com/channel/UCWMTHvA1A_lKIzm6-DwZAJA"><img src="imagenes/youtube.png" alt="youtube"></a>
-        <a href="https://fpalanturing.es/"><img src="imagenes/www.png" alt="www"></a>
+        </div>
+        <div class="redes">
+            <a href="https://www.facebook.com/cpifpalanturing/?locale=es_ES"><img src="imagenes/facebook.png" alt="facebook"></a>
+            <a href="https://x.com/cpifpalanturing?lang=es"><img src="imagenes/twitter.png" alt="twitter"></a>
+            <a href="https://www.instagram.com/cpifpalanturing/?hl=es"><img src="imagenes/instagram.png" alt="instagram"></a>
+            <a href="https://www.youtube.com/channel/UCWMTHvA1A_lKIzm6-DwZAJA"><img src="imagenes/youtube.png" alt="youtube"></a>
+            <a href="https://fpalanturing.es/"><img src="imagenes/www.png" alt="Pagina web del centro"></a>
+        </div>
     </footer>
 </body>
 </html>
