@@ -7,7 +7,7 @@ ventana = tk.Tk()
 ventana.title("Inicio de sesión")
 ventana.geometry("250x100")
 
-# Lista de usuarios 
+# Lista de usuarios (diccionario)
 usuarios = {
     "pepe": "1234",
     "maria": "python",

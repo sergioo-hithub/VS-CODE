@@ -1,35 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Sergio Doblas García">
+    <link rel="stylesheet" href="index.css">
     <title>Incidencia de clase</title>
 </head>
 <body>
     <header>
-        <img src="IAT-LOGOTIPO.jgp" alt="IAT-LOGOTIPO">
+        <img src="imagenes/IAT-LOGOTIPO.jpg" alt="IAT-LOGOTIPO">
     </header>
-    <form action="">
-        <fieldset>
-            <legend>
-                <h1>Nueva Incidencia</h1>
+    <main>
+        <form action="procesarincidencia.php" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Nueva Incidencia</legend>
                 <div class="elemento-formulario">
-                    <label for="Profesor"></label>
-                    <input type="text">
-                    <select name=""
+                    <label for="Profesor">Profesor *:</label>
+                    <input type="text" id="Profesor" name="Profesor" placeholder="Escribe tu nombre aquí." required><br>
+                    <label for="Correo electrónico">Correo electrónico *:</label>
+                    <input type="email" id="Correo electrónico" name="Correo electrónico" placeholder="Escribe tu nombre aquí." required><br>
+                    <label for="Departamento">Departamento *:</label>
+                    <select id="Departamento" name="Departamento" required>
+                    <option value="Elige">Elige la opción que quieras</option>
+                    <option value="Informatica">Informatica</option>
+                    <option value="sostenibilidad">sostenibilidad</option>
+                    </select>
                 </div>
                 <div class="elemento-formulario">
-                    <label for=""></label>
+                    <label for="Aula">Aula *:</label>
+                    <input type="number" id="Aula" name="Aula" placeholder="Indica aquí el aula de la Incidencia. " required><br>
+                    <label for="Dia de la incidencia">Dia de la incidencia *:</label>
+                    <input type="date" id="fecha" name="fecha" required><br>
+                    <label for="Hora">Hora de la incidencia *:</label>
+                    <input type="time" id="hora" name="hora" required>
                 </div>
                 <div class="elemento-formulario">
-                    <label for=""></label>
+                    <label for="descripción">Descripción de la incidencia *:</label>
+                    <textarea name="descripción" rows="2" cols="27"></textarea>
+                    <label for="Imagen">Imagen de la incidencia (opcional):</label>
+                    <button type="button" onclick=""
                 </div>
-            </legend>
-        </fieldset>
-    </form>
+            </fieldset>
+        </form>
+    </main>
     <footer>
-
+        <div class="Siguenos"></div>
+        <h3>Siguenos</h3>
+        <a href="https://www.facebook.com/cpifpalanturing/?locale=es_ES"><img src="imagenes/facebook.png" alt="facebook"></a>
+        <a href="https://x.com/cpifpalanturing?lang=es"><img src="imagenes/twitter.png" alt="twitter"></a>
+        <a href="https://www.instagram.com/cpifpalanturing/?hl=es"><img src="imagenes/instagram.png" alt="instagram"></a>
+        <a href="https://www.youtube.com/channel/UCWMTHvA1A_lKIzm6-DwZAJA"><img src="imagenes/youtube.png" alt="youtube"></a>
+        <a href="https://fpalanturing.es/"><img src="imagenes/www.png" alt="www"></a>
     </footer>
 </body>
 </html>
