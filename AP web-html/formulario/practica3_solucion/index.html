@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sergio Doblas García">
+    <title>Incidencia de clase</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <img src="imagenes/logo.png" alt="Logo del C.P.I.F.P. Alan Turing">
+    </header>
+
+    <main>
+        <form action="procesarincidencia.php" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Nueva incidencia</legend>
+
+                <div class="elemento-formulario">
+                    <label for="profesor">Profesor *:</label>
+                    <input type="text" id="profesor" name="profesor" placeholder="Escribe tu nombre aquí." required>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="correo">Correo electrónico *:</label>
+                    <input type="email" id="correo" name="correo" placeholder="Escribe tu correo aquí." required>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="departamento">Departamento *:</label>
+                    <select id="departamento" name="departamento" required>
+                        <option value="">Selecciona un departamento</option>
+                        <option value="informatica">Informática</option>
+                        <option value="electronica">Electrónica</option>
+                        <option value="fol">FOL</option>
+                        <option value="ingles">Inglés</option>
+                    </select>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="aula">Aula *:</label>
+                    <input type="number" id="aula" name="aula" min="1" placeholder="Indica aquí el aula de la incidencia." required>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="dia">Día de la incidencia *:</label>
+                    <input type="week" id="dia" name="dia" required>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="hora">Hora de la incidencia *:</label>
+                    <input type="time" id="hora" name="hora" required>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="descripcion">Descripción de la incidencia *:</label>
+                    <textarea id="descripcion" name="descripcion" rows="2" required></textarea>
+                </div>
+
+                <div class="elemento-imagen">
+                    <label for="imagen">Imagen de la incidencia (opcional):</label>
+                    <input type="file" id="imagen" name="imagen" accept="image/*">
+                </div>
+
+                <div class="botones-formulario">
+                    <input type="submit" value="Enviar incidencia">
+                    <input type="reset" value="Borrar formulario">
+                </div>
+            </fieldset>
+        </form>
+    </main>
+
+    <footer>
+        <h3>Síguenos</h3>
+        <a href="https://www.facebook.com/cpifpalanturing" target="_blank">
+            <img src="imagenes/facebook.png" alt="Facebook del centro">
+        </a>
+        <a href="https://twitter.com/cpifpalanturing" target="_blank">
+            <img src="imagenes/twitter.png" alt="Twitter del centro">
+        </a>
+        <a href="https://www.instagram.com/cpifpalanturing/" target="_blank">
+            <img src="imagenes/instagram.png" alt="Instagram del centro">
+        </a>
+        <a href="https://www.youtube.com/@cpifpalanturing" target="_blank">
+            <img src="imagenes/youtube.png" alt="Canal de YouTube del centro">
+        </a>
+        <a href="https://fpalanturing.es/" target="_blank">
+            <img src="imagenes/web.png" alt="Página web del centro">
+        </a>
+    </footer>
+</body>
+</html>

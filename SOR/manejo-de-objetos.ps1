@@ -1,7 +1,13 @@
+# $alumnos[138]
+# $alumnos[197].nombre
+# $alumnos[109].primer_apellido
+# $alumnos[31].grupo
+# $alumnos[67].edad
+
+param($fila)
+
 $alumnos = import-csv -Path SOR\alumnos.csv -Delimiter ";"
-$alumnos[138]
-$alumnos[197].nombre
-$alumnos[109].primer_apellido
-$alumnos[31].grupo
-$alumnos[67].edad
-"$($alumnos[183].nombre) $($alumnos[183].primer_apellido) $($alumnos[183].segundo_apellido) su edad es de $($alumnos[183].edad) anios y pertenece al grupo $($alumnos[183].grupo)"
+
+"Esta es la fila --> "+$fila
+
+"$($alumnos[$fila].nombre) $($alumnos[$fila].primer_apellido) $($alumnos[$fila].segundo_apellido) su edad es de $($alumnos[$fila].edad) anios y pertenece al grupo $($alumnos[$fila].grupo)"
