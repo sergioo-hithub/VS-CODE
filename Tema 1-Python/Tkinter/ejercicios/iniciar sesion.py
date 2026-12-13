@@ -4,10 +4,6 @@ from tkinter import messagebox
 window = Tk()
 window.title("Iniciar Sesión")  
 window.geometry('300x200')
-
-
-
-
 lbl_title = Label(window, text="Iniciar Sesión", font=("Arial Bold", 20))
 lbl_title.grid(column=1, row=0,)
 
@@ -22,7 +18,6 @@ lbl_passw.grid(column=0, row=2)
 
 txt_passw = Entry(window, width=20)
 txt_passw.grid(column=1, row=2)
-
 
 lbl_resultado = Label(window, text="")
 lbl_resultado.grid(column=1, row=4)
@@ -40,6 +35,5 @@ def sesion():
 
 btn_start = Button(window, text="Iniciar Sesión", command=sesion)
 btn_start.grid(column=1, row=3)
-
 
 window.mainloop()

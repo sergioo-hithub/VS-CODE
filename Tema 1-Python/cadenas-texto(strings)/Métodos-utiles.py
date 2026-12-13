@@ -1,5 +1,5 @@
 # Métodos útiles
-# Método	            Qué hace	                                            Ejemplo con t = "hola mundo"
+# Método	            Qué hace	                                           Ejemplo con t = "hola mundo"
 # len(t)	            Número de caracteres	                                10
 # t.upper()	            Mayúsculas	                                            "HOLA MUNDO"
 # t.lower()	            Minúsculas	                                            "hola mundo"

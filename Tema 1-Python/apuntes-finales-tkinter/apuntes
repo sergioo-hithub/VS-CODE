@@ -1,0 +1,84 @@
+# APUNTES DE PYTHON – TKINTER
+
+## 1. ¿Qué es Tkinter?
+Tkinter es una biblioteca de Python que permite crear interfaces gráficas, como ventanas, botones, cuadros de texto y etiquetas.
+
+## 2. Importar Tkinter
+- `import tkinter as tk`: importa la biblioteca Tkinter.
+- `tk`: es el nombre abreviado que utilizamos para acceder a sus funciones y elementos.
+
+## 3. Crear y configurar una ventana
+- `tk.Tk()`: crea la ventana principal.
+- `title()`: establece el título de la ventana.
+- `geometry()`: establece el tamaño de la ventana mediante ancho y alto.
+- `mainloop()`: mantiene la ventana abierta y permite que funcione la interfaz gráfica.
+
+## 4. Widgets (elementos gráficos)
+Los widgets son los elementos que podemos introducir dentro de una ventana.
+
+- `tk.Label()`: crea una etiqueta para mostrar texto.
+- `tk.Entry()`: crea un cuadro de entrada para que el usuario escriba información.
+- `tk.Button()`: crea un botón que permite ejecutar una acción.
+- `tk.Text()`: crea un cuadro de texto que permite escribir varias líneas.
+- `tk.Checkbutton()`: crea una casilla de verificación.
+
+El parámetro `text` permite establecer el texto que aparecerá en un elemento gráfico.
+
+## 5. Métodos de posicionamiento
+
+Sirven para organizar y colocar los elementos gráficos dentro de una ventana.
+
+- `pack()`: coloca los elementos de forma automática, normalmente uno debajo de otro.
+- `grid()`: organiza los elementos mediante una cuadrícula formada por filas y columnas.
+- `place()`: permite colocar los elementos en posiciones concretas mediante coordenadas.
+
+En `grid()`:
+- `row`: indica la fila.
+- `column`: indica la columna.
+
+En `place()`:
+- `x`: indica la posición horizontal.
+- `y`: indica la posición vertical.
+
+IMPORTANTE: No se deben mezclar `pack()` y `grid()` dentro del mismo contenedor.
+
+## 6. Botones y funciones
+
+Los botones permiten ejecutar una acción cuando el usuario hace clic sobre ellos.
+
+- `command`: indica qué función se ejecutará al pulsar el botón.
+- `def`: permite definir una función.
+- `config()`: permite modificar las propiedades de un elemento gráfico, como su texto.
+- `command=funcion`: conecta el botón con una función. Se escribe sin paréntesis para que se ejecute al pulsar el botón.
+
+## 7. Obtener información de los elementos
+
+- `get()`: obtiene el contenido introducido por el usuario en un cuadro `Entry`.
+- `int()`: convierte un valor en un número entero.
+- `float()`: convierte un valor en un número decimal.
+
+El contenido obtenido mediante `get()` es inicialmente texto, por lo que es necesario convertirlo si queremos realizar operaciones matemáticas.
+
+## 8. Resumen de las instrucciones más importantes
+
+| Instrucción | Función |
+|---|---|
+| `import tkinter as tk` | Importar Tkinter. |
+| `tk.Tk()` | Crear la ventana principal. |
+| `title()` | Establecer el título. |
+| `geometry()` | Establecer el tamaño. |
+| `mainloop()` | Mantener la ventana funcionando. |
+| `tk.Label()` | Mostrar texto. |
+| `tk.Entry()` | Introducir texto. |
+| `tk.Button()` | Crear un botón. |
+| `tk.Text()` | Crear un cuadro de texto multilínea. |
+| `tk.Checkbutton()` | Crear una casilla de verificación. |
+| `pack()` | Colocar elementos automáticamente. |
+| `grid()` | Organizar elementos en filas y columnas. |
+| `place()` | Colocar elementos mediante coordenadas. |
+| `get()` | Obtener el contenido de un Entry. |
+| `config()` | Modificar las propiedades de un elemento. |
+| `command` | Asociar una función a un botón. |
+| `int()` | Convertir a entero. |
+| `float()` | Convertir a decimal. |
+| `def` | Definir una función. |
