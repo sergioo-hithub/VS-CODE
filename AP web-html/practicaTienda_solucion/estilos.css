@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: Arial, sans-serif;
+    background-color: #F4F4F4;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+
+    text-align: center;
+}
+
+.cabecera-imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cabecera-imagen img {
+    width: 100px;
+    height: 100px;
+
+    margin-right: 15px;
+}
+
+/* MENÚ */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    margin: 0;
+    padding: 10px;
+
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    flex: 1;
+    padding: 0 2rem 2rem 2rem;
+}
+
+.contenedor-principal > h1 {
+    text-align: center;
+}
+
+/* GALERÍA FLEX */
+
+.contenedor-tarjetas-productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+
+    padding: 10px;
+}
+
+/* TARJETAS */
+
+.tarjeta {
+    width: 220px;
+
+    padding: 20px;
+
+    border: 2px solid #CCC;
+    border-radius: 10px;
+
+    background-color: #F9F9F9;
+
+    text-align: center;
+
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s;
+}
+
+.tarjeta img {
+    max-width: 75%;
+
+    border-radius: 10px;
+}
+
+.tarjeta h2 {
+    color: #333;
+}
+
+.descripcion-producto {
+    color: #777;
+}
+
+.precio {
+    color: #E74C3C;
+    font-size: 1.25rem;
+}
+
+/*
+    Código proporcionado al alumnado.
+    No es necesario conocer transform ni transition.
+*/
+
+.tarjeta:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* PIE */
+
+footer {
+    background-color: #4CAF50;
+    color: white;
+
+    text-align: center;
+
+    font-size: 0.9rem;
+}
